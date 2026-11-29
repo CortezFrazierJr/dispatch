@@ -14,7 +14,7 @@
     "@sentry/browser": "^6.3.5",
     "@sentry/integrations": "^6.3.5",
     "apexcharts": "^3.27.1",
-    "axios": "^0.21.1",
+    "axios": "^1.21.1",
     "date-fns": "^2.21.1",
     "date-fns-tz": "^1.1.6",
     "font-awesome": "^4.7.0",
@@ -47,7 +47,7 @@
     "@vue/cli-service": "^4.1.1",
     "@vue/eslint-config-prettier": "^6.0.0",
     "babel-eslint": "^10.1.0",
-    "cross-env": "^7.0.3",
+    "cross-env": "^10.1.0",
     "eslint": "^6.7.2",
     "eslint-config-prettier": "^6.15.0",
     "eslint-plugin-prettier": "^3.3.1",
@@ -64,7 +64,7 @@
     "vue-cli-plugin-vuetify": "^2.3.1",
     "vue-template-compiler": "^2.6.12",
     "vuetify-loader": "^1.7.2",
-    "yarn": "^1.22.10"
+    "yarn": "^2.4.3"
   },
   "eslintConfig": {
     "root": true,
